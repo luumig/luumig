@@ -1,1 +1,1 @@
-mirror of [codeberg.org/luumig](https://codeberg.org/luumig)
+mirror of [codeberg.org/luumig](https://codeberg.org/luumig?tab=activity)
